@@ -1,5 +1,11 @@
 # Lanternline
 
+![Lanternline badge](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+![Lanternline rank badge](https://make.fun/badge/best-fishing-game-20261213-1200/23Cellos/best-fishing-game-20261213-1200/rank.svg)
+![Lanternline reward badge](https://make.fun/badge/best-fishing-game-20261213-1200/23Cellos/best-fishing-game-20261213-1200/reward.svg)
+
+[make.fun bounty: best-fishing-game-20261213-1200](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
 A complete original fishing game about casting into shifting tides and reading
 the bend of your rod. Everything is procedural canvas art in a single 1280×720
 field: layered sky with sun/moon, clouds and stars, a distant shore, animated
